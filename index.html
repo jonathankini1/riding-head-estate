@@ -138,6 +138,16 @@ tr.tot td{font-weight:600;color:var(--ink);border-bottom:0;border-top:1px solid 
 .card i{font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--amber)}
 .card h3{font-size:31px;margin:8px 0 12px;color:var(--ink)}
 .card p{font-size:15.5px;margin:0}
+.approved{background:var(--gold);color:var(--ink);padding:clamp(44px,6vw,76px) 0}
+.approved .eyebrow{color:var(--ink);opacity:.7;margin-bottom:12px}
+.approved h2{font-size:clamp(30px,4.4vw,56px);color:var(--ink);max-width:16em}
+.approved p{margin:16px 0 0;max-width:42em}
+.heat{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(20px,4vw,56px);align-items:center;background:var(--ink);color:rgba(255,255,255,.86);padding:clamp(26px,3.6vw,44px);margin-top:48px}
+.heat .eyebrow{color:var(--gold);margin-bottom:10px}
+.heat h3{font-size:clamp(30px,3.4vw,44px);color:#fff}
+.heat p{margin:0}
+.heat + .cards{margin-top:40px}
+@media (max-width:980px){.heat{grid-template-columns:1fr}}
 .cards.four{grid-template-columns:repeat(4,1fr)}
 .cards{grid-auto-rows:auto}
 .cards .card{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-content:start;row-gap:0}
@@ -245,7 +255,7 @@ footer b{color:rgba(255,255,255,.8);font-weight:500}
     <img src="assets/hero.jpg" alt="The glazed gable of The Fisherman's Retreat looking out across the valley to the moors" fetchpriority="high">
   </picture>
   <div class="wrap">
-    <p class="eyebrow">Development opportunity · Freehold · Approved by planning committee</p>
+    <p class="eyebrow">Approved by planning committee · Freehold · Development opportunity</p>
     <h1>The Fisherman's Retreat is for sale.</h1>
     <p class="sub">A well-known restaurant building in the hills above Ramsbottom. The planning committee has unanimously approved a gated private community of eighteen apartments, and the groundwork is already in.</p>
     <div class="cta">
@@ -263,6 +273,14 @@ footer b{color:rgba(255,255,255,.8);font-weight:500}
     <div class="fact"><b>35</b><span>Parking bays, four with EV charging</span></div>
     <div class="fact"><b>Freehold</b><span>Restaurant closed February 2026</span></div>
     <div class="fact"><b>£3m+</b><span>Guide price</span></div>
+  </div>
+</section>
+
+<section class="approved" aria-label="Planning">
+  <div class="wrap">
+    <p class="eyebrow">Planning</p>
+    <h2>Approved unanimously by the planning committee.</h2>
+    <p>In March 2026 Rossendale Borough Council's planning committee voted unanimously to approve eighteen apartments with 35 parking bays.</p>
   </div>
 </section>
 
@@ -334,6 +352,7 @@ footer b{color:rgba(255,255,255,.8);font-weight:500}
       <div class="rv">
         <ul class="list">
           <li><b>Gated entrance</b> to a private community with its own grounds.</li>
+          <li><b>Heating from the lake</b>, through a heat pump system already on site.</li>
           <li><b>35 parking bays</b>, including four EV charging points and four accessible bays, plus motorcycle spaces.</li>
           <li><b>Private patios</b> to the ground-level homes, and four apartments with their own front doors.</li>
           <li><b>Two communal entrances</b>, secure cycle store, landlord stores and two bin stores with refuse-vehicle turning.</li>
@@ -366,6 +385,10 @@ footer b{color:rgba(255,255,255,.8);font-weight:500}
     <p class="eyebrow rv">Ready for a builder</p>
     <h2 class="h2 rv" style="max-width:15em">A head start, not a bare site.</h2>
     <p class="rv" style="max-width:40em;margin-top:26px">The family started building here themselves, so much of the early cost and risk has already been dealt with.</p>
+    <div class="heat rv">
+      <div><p class="eyebrow">Heating</p><h3>Heated by the lake.</h3></div>
+      <p>A heat pump system already on site draws its heat from the original Fisherman's Retreat lake. It can heat the homes, so they rely less on outside energy, and it is there to use while the apartments are being built.</p>
+    </div>
     <div class="cards">
       <div class="card rv"><i>Groundworks</i><h3>Foundations are in</h3><p>The foundations, footings and drainage for the south wing are already in the ground.</p></div>
       <div class="card rv"><i>Materials</i><h3>Stone on site</h3><p>There is enough stone on site to complete the new part of the building, which saves a large materials bill.</p></div>
@@ -438,16 +461,19 @@ footer b{color:rgba(255,255,255,.8);font-weight:500}
   <div class="wrap loc">
     <div class="rv">
       <p class="eyebrow">Location</p>
-      <h2 class="h2">In the hills, fifteen miles from Manchester.</h2>
-      <p style="margin-top:26px">The property is on Riding Head Lane in Shuttleworth, on the east side of the valley above Ramsbottom. Junction 1 of the M66 is about two miles away, so Manchester, the M60 and the airport are easy to reach.</p>
+      <h2 class="h2">Open countryside, two miles from the motorway.</h2>
+      <p style="margin-top:26px">The property sits in open countryside on Riding Head Lane in Shuttleworth, above Ramsbottom. Junction 1 of the M66 is about two miles away, so Manchester, the M60 and M62, the airport and the main hospitals are all close.</p>
       <div class="times" id="times">
         <div><span>Ramsbottom town centre</span><b>1.7 miles</b></div>
         <div><span>M66, junction 1</span><b>2 miles</b></div>
+        <div><span>Bury town centre and Metrolink</span><b>7 miles</b></div>
+        <div><span>Fairfield General Hospital, Bury</span><b>7 miles</b></div>
         <div><span>Manchester city centre</span><b>15 miles</b></div>
+        <div><span>Manchester Royal Infirmary</span><b>18 miles</b></div>
         <div><span>City Airport Manchester (Barton)</span><b>18 miles</b></div>
         <div><span>Manchester Airport</span><b>28 miles</b></div>
       </div>
-      <p class="cap">Approximate road distances. Manchester city centre is about half an hour by car outside peak hours. Riding Head Lane, Shuttleworth, Ramsbottom BL0 0HH.</p>
+      <p class="cap">Approximate road distances. Outside peak hours it is about 15 minutes to Bury and Fairfield hospital, half an hour to Manchester city centre and 40 minutes to Manchester Airport. Riding Head Lane, Shuttleworth, Ramsbottom BL0 0HH.</p>
     </div>
     <div class="map rv" id="map">
       <span class="hint">Click or tap to move the map</span>
